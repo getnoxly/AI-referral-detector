@@ -1,0 +1,47 @@
+[
+  {
+    "name": "chatgpt",
+    "domains": ["chatgpt.com", "chat.openai.com"],
+    "confidence": "high"
+  },
+  {
+    "name": "perplexity",
+    "domains": ["perplexity.ai"],
+    "confidence": "high"
+  },
+  {
+    "name": "gemini",
+    "domains": ["gemini.google.com"],
+    "confidence": "high"
+  },
+  {
+    "name": "claude",
+    "domains": ["claude.ai"],
+    "confidence": "high"
+  },
+  {
+    "name": "bing_copilot",
+    "domains": ["bing.com", "copilot.microsoft.com"],
+    "confidence": "medium"
+  },
+  {
+    "name": "deepseek",
+    "domains": ["deepseek.com", "chat.deepseek.com"],
+    "confidence": "high"
+  },
+  {
+    "name": "grok",
+    "domains": ["grok.com", "x.com/i/grok"],
+    "confidence": "medium"
+  },
+  {
+    "name": "meta_ai",
+    "domains": ["meta.ai"],
+    "confidence": "high"
+  },
+  {
+    "name": "you_com",
+    "domains": ["you.com"],
+    "confidence": "medium"
+  }
+]
