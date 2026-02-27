@@ -10,7 +10,7 @@ No cookies. No fingerprinting. No dependencies. Just referrer detection that wor
 
 ## Why This Exists
 
-AI-driven traffic to US retail sites grew **4,700% YoY** as of July 2025. ChatGPT processes roughly **50 million shopping queries per day**. Yet most analytics tools can't tell you if a single visit came from AI.
+AI-driven traffic to US retail sites [grew **4,700% YoY** as of July 2025](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites). ChatGPT processes roughly [**50 million shopping queries per day**](https://www.linkedin.com/pulse/chatgpt-now-processing-50-million-shopping-queries-daily-goflow360-ihdkc/). Yet most analytics tools can't tell you if a single visit came from AI.
 
 If you can't measure it, you can't optimize for it.
 
