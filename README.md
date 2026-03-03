@@ -1,4 +1,4 @@
-# 🦖 Mantasaur AI Referral Detector
+# Mantasaur AI Referral Detector
 
 **Traditional analytics are blind to AI traffic. This fixes that.**
 
